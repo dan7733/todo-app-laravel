@@ -1,0 +1,51 @@
+/* Làm nền trang web dịu mắt hơn */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Bo góc và tạo bóng cho khung chứa (Card) */
+.todo-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Hiệu ứng di chuột (hover) mượt mà cho từng dòng công việc */
+.task-item {
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+}
+
+.task-item:hover {
+    transform: translateX(5px);
+    border-left: 4px solid #0d6efd;
+    background-color: #fff !important;
+}
+
+/* Giao diện khi công việc đã hoàn thành */
+.task-completed {
+    background-color: #f8f9fa;
+    border-left: 4px solid #198754 !important;
+}
+
+.task-completed .form-control {
+    color: #6c757d;
+}
+
+/* Tùy chỉnh kích thước ô Checkbox cho dễ bấm */
+.custom-checkbox {
+    width: 1.5rem;
+    height: 1.5rem;
+    cursor: pointer;
+}
+
+/* Ẩn viền ô nhập text (Tên công việc) khi bình thường, chỉ hiện màu nền khi click vào */
+.task-input {
+    box-shadow: none !important;
+    transition: background-color 0.3s ease;
+}
+
+.task-input:focus {
+    background-color: #e9ecef !important;
+    border-radius: 5px;
+}

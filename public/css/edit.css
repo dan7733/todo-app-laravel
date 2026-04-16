@@ -1,0 +1,32 @@
+/* Hiệu ứng trượt và mờ dần khi load trang Edit */
+.animate-fade-in {
+    animation: fadeInUp 0.5s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hiệu ứng viền xanh đẹp mắt khi click vào ô nhập tên */
+.task-input-focus:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+    background-color: #f8fbff;
+}
+
+/* Đổi con trỏ chuột thành hình bàn tay khi di chuột vào nút công tắc */
+.cursor-pointer {
+    cursor: pointer;
+}
+
+/* Bỏ viền xanh (outline) mặc định hơi xấu của Bootstrap khi click vào switch */
+.custom-switch:focus {
+    box-shadow: none;
+}
